@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body main {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body main section {
+  height: 50%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body main section #image {
+  position: relative;
+}
+body main section #image:hover #text {
+  transform: translateY(0%);
+  opacity: 1;
+  transition: all 0.5s ease;
+}
+body main section #image img {
+  height: 500px;
+  width: 500px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body main section #image #text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  width: 500px;
+  bottom: 0;
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  padding-bottom: 1rem;
+  transform: translateY(100%);
+  opacity: 0;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+}
+body main section #image #text h1 {
+  background: linear-gradient(90deg, rgb(var(--x), var(--y), var(--z)), #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body main section #image #text .tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+body main section #image #text .tags .tag {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #aaa;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+body main section #image #text .tags .tag:hover {
+  background: white;
+  color: black;
+  transform: scale(1.1);
+}
+
+:root {
+  --x: 255;
+  --y: 255;
+  --z: 255;
+}/*# sourceMappingURL=style.css.map */
